@@ -1,0 +1,1261 @@
+fileFormatVersion: 2
+guid: 9bad4aaca0e74eb458586caa090890d7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -337195825353496560
+    second: Beatle_Attack_0
+  - first:
+      213: 6507470374428662177
+    second: Beatle_Attack_1
+  - first:
+      213: 1805076051754846441
+    second: Beatle_Attack_2
+  - first:
+      213: -371042573114556895
+    second: Beatle_Attack_3
+  - first:
+      213: -3127981014019071490
+    second: Beatle_Attack_4
+  - first:
+      213: -2327024831578908214
+    second: Beatle_Attack_5
+  - first:
+      213: -2366390358775224086
+    second: Beatle_Attack_6
+  - first:
+      213: -9147741066805863846
+    second: Beatle_Attack_7
+  - first:
+      213: 8621510882843100245
+    second: Beatle_Attack_8
+  - first:
+      213: 8089466272341405032
+    second: Beatle_Attack_9
+  - first:
+      213: 5939323642002255232
+    second: Beatle_Attack_10
+  - first:
+      213: 6108963858133419445
+    second: Beatle_Attack_11
+  - first:
+      213: 830466487808319922
+    second: Beatle_Attack_12
+  - first:
+      213: -4810498634287765957
+    second: Beatle_Attack_13
+  - first:
+      213: -4664820660751513641
+    second: Beatle_Attack_14
+  - first:
+      213: 8239918179057964282
+    second: Beatle_Attack_15
+  - first:
+      213: -9058199800185549675
+    second: Beatle_Attack_16
+  - first:
+      213: -6872799668474773326
+    second: Beatle_Attack_17
+  - first:
+      213: -3884912075204049626
+    second: Beatle_Attack_18
+  - first:
+      213: 1686056825795134316
+    second: Beatle_Attack_19
+  - first:
+      213: -4557141388018119398
+    second: Beatle_Attack_20
+  - first:
+      213: 7894826012024633931
+    second: Beatle_Attack_21
+  - first:
+      213: -155732952899992475
+    second: Beatle_Attack_22
+  - first:
+      213: -8815070855023461521
+    second: Beatle_Attack_23
+  - first:
+      213: 6128508504174901504
+    second: Beatle_Attack_24
+  - first:
+      213: -6899071945351196543
+    second: Beatle_Attack_25
+  - first:
+      213: 4173941993558743890
+    second: Beatle_Attack_26
+  - first:
+      213: 4564480292077325622
+    second: Beatle_Attack_27
+  - first:
+      213: 2447797879459256661
+    second: Beatle_Attack_28
+  - first:
+      213: -905715566111506439
+    second: Beatle_Attack_29
+  - first:
+      213: -6107077405425431000
+    second: Beatle_Attack_30
+  - first:
+      213: -6986891955811888119
+    second: Beatle_Attack_31
+  - first:
+      213: -1188943464047463472
+    second: Beatle_Attack_32
+  - first:
+      213: -4741451832021856169
+    second: Beatle_Attack_33
+  - first:
+      213: -2174281860858099766
+    second: Beatle_Attack_34
+  - first:
+      213: 5418684995762947728
+    second: Beatle_Attack_35
+  - first:
+      213: -7896974073757579500
+    second: Beatle_Attack_36
+  - first:
+      213: -3124521573137799847
+    second: Beatle_Attack_37
+  - first:
+      213: -2888202489924472191
+    second: Beatle_Attack_38
+  - first:
+      213: 6023718295536187168
+    second: Beatle_Attack_39
+  - first:
+      213: -5395991891881941823
+    second: Beatle_Attack_40
+  - first:
+      213: -3730035675337256039
+    second: Beatle_Attack_41
+  - first:
+      213: 7524381010030795573
+    second: Beatle_Attack_42
+  - first:
+      213: 3489303588732926156
+    second: Beatle_Attack_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Beatle_Attack_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 66
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0186f02fe2a025bf0800000000000000
+      internalID: -337195825353496560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beatle_Attack_1
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 66
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a9d236d3dd2f4a50800000000000000
+      internalID: 6507470374428662177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beatle_Attack_2
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 66
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e88969fa1bec0910800000000000000
+      internalID: 1805076051754846441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beatle_Attack_3
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 67
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12eb5f0eebac9daf0800000000000000
+      internalID: -371042573114556895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beatle_Attack_4
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 70
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef12a3b27dd2794d0800000000000000
+      internalID: -3127981014019071490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beatle_Attack_5
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 71
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac9d93aae3fb4bfd0800000000000000
+      internalID: -2327024831578908214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beatle_Attack_6
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 71
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae82b41a184e82fd0800000000000000
+      internalID: -2366390358775224086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beatle_Attack_7
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 70
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5a98cf67f1bc0180800000000000000
+      internalID: -9147741066805863846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beatle_Attack_8
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 69
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 554070f1872c5a770800000000000000
+      internalID: 8621510882843100245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beatle_Attack_9
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 68
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86da96107be834070800000000000000
+      internalID: 8089466272341405032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beatle_Attack_10
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 66
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08daf9f6267bc6250800000000000000
+      internalID: 5939323642002255232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beatle_Attack_11
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 44
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b50eb5234667c450800000000000000
+      internalID: 6108963858133419445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beatle_Attack_12
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 44
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b16ea3eed8668b00800000000000000
+      internalID: 830466487808319922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beatle_Attack_13
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 44
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b36a6ceaafcad3db0800000000000000
+      internalID: -4810498634287765957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beatle_Attack_14
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 45
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d7c007035a334fb0800000000000000
+      internalID: -4664820660751513641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beatle_Attack_15
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 48
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af498094de11a5270800000000000000
+      internalID: 8239918179057964282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beatle_Attack_16
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 49
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59c0d6d264fca4280800000000000000
+      internalID: -9058199800185549675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beatle_Attack_17
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 49
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b0832c7d19ee90a0800000000000000
+      internalID: -6872799668474773326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beatle_Attack_18
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 48
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62546ddfc05061ac0800000000000000
+      internalID: -3884912075204049626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beatle_Attack_19
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 47
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6344acffb3166710800000000000000
+      internalID: 1686056825795134316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beatle_Attack_20
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 46
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1d03f76d08c1c0c0800000000000000
+      internalID: -4557141388018119398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beatle_Attack_21
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 44
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4afd3aed6e009d60800000000000000
+      internalID: 7894826012024633931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beatle_Attack_22
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 21
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 564c29654b9b6ddf0800000000000000
+      internalID: -155732952899992475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beatle_Attack_23
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 22
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6b7d68f2c39aa580800000000000000
+      internalID: -8815070855023461521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beatle_Attack_24
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 22
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0093e4aa306dc0550800000000000000
+      internalID: 6128508504174901504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beatle_Attack_25
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 25
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1809a795e929140a0800000000000000
+      internalID: -6899071945351196543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beatle_Attack_26
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 27
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25b972fe022dce930800000000000000
+      internalID: 4173941993558743890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beatle_Attack_27
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 27
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63d4a8954aa485f30800000000000000
+      internalID: 4564480292077325622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beatle_Attack_28
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 25
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5599f1fc33358f120800000000000000
+      internalID: 2447797879459256661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beatle_Attack_29
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 24
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ffb166cd704e63f0800000000000000
+      internalID: -905715566111506439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beatle_Attack_30
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 23
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82e8dc9d47d4f3ba0800000000000000
+      internalID: -6107077405425431000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beatle_Attack_31
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 22
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9045cc9c8c2990f90800000000000000
+      internalID: -6986891955811888119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beatle_Attack_32
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 22
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d3bd6ff736008fe0800000000000000
+      internalID: -1188943464047463472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beatle_Attack_33
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 0
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75056b81eaaf23eb0800000000000000
+      internalID: -4741451832021856169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beatle_Attack_34
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 0
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac74af9da2663d1e0800000000000000
+      internalID: -2174281860858099766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beatle_Attack_35
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 0
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09680325b49033b40800000000000000
+      internalID: 5418684995762947728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beatle_Attack_36
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 1
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 417c53d7bef486290800000000000000
+      internalID: -7896974073757579500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beatle_Attack_37
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 3
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 955a3140f2873a4d0800000000000000
+      internalID: -3124521573137799847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beatle_Attack_38
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 4
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18237a4432b0be7d0800000000000000
+      internalID: -2888202489924472191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beatle_Attack_39
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 6
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 027b470ffdb889350800000000000000
+      internalID: 6023718295536187168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beatle_Attack_40
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 6
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c42d79a6f59d15b0800000000000000
+      internalID: -5395991891881941823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beatle_Attack_41
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 6
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9931dfbd0504c3cc0800000000000000
+      internalID: -3730035675337256039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beatle_Attack_42
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 4
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53b9499a9a8fb6860800000000000000
+      internalID: 7524381010030795573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Beatle_Attack_43
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 2
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc8fbe7702f7c6030800000000000000
+      internalID: 3489303588732926156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Beatle_Attack_0: -337195825353496560
+      Beatle_Attack_1: 6507470374428662177
+      Beatle_Attack_10: 5939323642002255232
+      Beatle_Attack_11: 6108963858133419445
+      Beatle_Attack_12: 830466487808319922
+      Beatle_Attack_13: -4810498634287765957
+      Beatle_Attack_14: -4664820660751513641
+      Beatle_Attack_15: 8239918179057964282
+      Beatle_Attack_16: -9058199800185549675
+      Beatle_Attack_17: -6872799668474773326
+      Beatle_Attack_18: -3884912075204049626
+      Beatle_Attack_19: 1686056825795134316
+      Beatle_Attack_2: 1805076051754846441
+      Beatle_Attack_20: -4557141388018119398
+      Beatle_Attack_21: 7894826012024633931
+      Beatle_Attack_22: -155732952899992475
+      Beatle_Attack_23: -8815070855023461521
+      Beatle_Attack_24: 6128508504174901504
+      Beatle_Attack_25: -6899071945351196543
+      Beatle_Attack_26: 4173941993558743890
+      Beatle_Attack_27: 4564480292077325622
+      Beatle_Attack_28: 2447797879459256661
+      Beatle_Attack_29: -905715566111506439
+      Beatle_Attack_3: -371042573114556895
+      Beatle_Attack_30: -6107077405425431000
+      Beatle_Attack_31: -6986891955811888119
+      Beatle_Attack_32: -1188943464047463472
+      Beatle_Attack_33: -4741451832021856169
+      Beatle_Attack_34: -2174281860858099766
+      Beatle_Attack_35: 5418684995762947728
+      Beatle_Attack_36: -7896974073757579500
+      Beatle_Attack_37: -3124521573137799847
+      Beatle_Attack_38: -2888202489924472191
+      Beatle_Attack_39: 6023718295536187168
+      Beatle_Attack_4: -3127981014019071490
+      Beatle_Attack_40: -5395991891881941823
+      Beatle_Attack_41: -3730035675337256039
+      Beatle_Attack_42: 7524381010030795573
+      Beatle_Attack_43: 3489303588732926156
+      Beatle_Attack_5: -2327024831578908214
+      Beatle_Attack_6: -2366390358775224086
+      Beatle_Attack_7: -9147741066805863846
+      Beatle_Attack_8: 8621510882843100245
+      Beatle_Attack_9: 8089466272341405032
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
